@@ -1,0 +1,1 @@
+Information about how it works
