@@ -56,8 +56,6 @@ public class Class
 
 See also : ``SafeContainer``
 
-**
-
 ### Tests
 It's much appreciated that you test your code. There are three kind of tests for `SafeOrbit`:
  1. **Unit tests :** Unit tests for the code/functionality of a single class. See suggestedpattern for creating unit testable classes. This library is aware of internal code of `SafeOrbit`.
