@@ -1,2 +1,68 @@
-# Guidelines for exceptions
+# How to contribute
+* Join the coding process
+* Open [issues](https://github.com/undergroundwires/safeOrbit/issues)
+* Donate
+
+## Join the coding process
+
+### Fork it
+
+1. Fork it.
+2. Create a branch (`git checkout -b my_safeorbit_branch`)
+3. Commit your changes (`git commit -am "Added cool stuff"`)
+4. Push to the branch (`git push origin my_safeorbit_branch`)
+5. Open a [Pull Request](https://github.com/undergroundwires/SafeOrbit/pulls)
+6. Relax and wait
+
+### Coding conventions
+
+### Constructor injection
+`SafeOrbit` uses a constructor injection pattern for more testability and inner security.
+
+#### Suggested pattern
+* You create your unit-testable internal constructor and inject dependencies **for internal test mode**:
+* You inject the dependencies from constructors **for the production mode**. It allows the library user to use the simple constructors and makes the library take advantage of ``SafeContainer`` protection:
+
+```C#
+public class Class
+{
+   //for internal testing
+   private readonly IInjectedService _injectedService; //consume this
+   internal Class(IInjectedService injectedService)
+   {
+      _injectedService = injectedService;
+   }
+   
+   //for production mode 
+   public class { } : this(LibraryManagement.Factory.Get<IInjectedService>());
+}
+```
+
+If the type is not registered in the library then you can register it in FactoryBootstrapper.cs as following :+1: 
+```C#
+    public class FactoryBootstrapper
+    {
+        public static void Bootstrap(ISafeContainer safeContainer)
+        {
+          ..
+          safeContainer.Register<IInjectedService, InjectedService>();
+          ..
+         }
+     }
+```
+
+
+### Tests
+It's much appreciated that you test your code. There are three kind of tests for `SafeOrbit`:
+1. Unit tests : Unit tests for the code/functionality of a single class. See suggestedpattern for creating unit testable classes. This library is aware of internal code of `SafeOrbit`.
+2. Integration tests : Tests where you test classes with satisfied dependencies and their integration. This library is not aware of internal code of `SafeOrbit`.
+3. Performance tests : These are experimental tests and the results may vary for the computers. You can measure and test the performance of the classes for a goal.
+
+### Guidelines for exceptions
 All exceptions must be derived from `SafeOrbit` exception.
+
+### Donate
+You can also support the project by buying me a coffee
+
+[![](https://raw.githubusercontent.com/undergroundwires/SafeOrbit/master/docs/img/paypal_donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CXXENGW8QMABC)
+
