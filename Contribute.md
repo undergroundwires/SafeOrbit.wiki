@@ -1,7 +1,7 @@
 # How to contribute
-* Join the coding process
+* [Join the coding process](#suggested-pattern)
 * Open [issues](https://github.com/undergroundwires/safeOrbit/issues)
-* Donate
+* [Donate](#donate)
 
 ## Join the coding process
 
@@ -16,12 +16,15 @@
 
 ### Coding conventions
 
-### Constructor injection
+#### Constructor injection
 `SafeOrbit` uses a constructor injection pattern for more testability and inner security.
 
 #### Suggested pattern
-* You create your unit-testable internal constructor and inject dependencies **for internal test mode**:
-* You inject the dependencies from constructors **for the production mode**. It allows the library user to use the simple constructors and makes the library take advantage of ``SafeContainer`` protection:
+
+`SafeOrbit` uses a very simple and easy way of achieving testability and leaving a parameterless constructor for the framework callers.
+
+1. You create your unit-testable internal constructor and inject dependencies **for internal test mode**:
+2. You inject the dependencies from constructors **for the production mode**. It allows the library user to use the simple constructors and makes the library take advantage of ``SafeContainer`` protection:
 
 ```C#
 public class Class
@@ -38,7 +41,7 @@ public class Class
 }
 ```
 
-If the type is not registered in the library then you can register it in FactoryBootstrapper.cs as following :+1: 
+3. If the type is not registered in the library then you must register it in **``FactoryBootstrapper.cs``** as following :+1: 
 ```C#
     public class FactoryBootstrapper
     {
@@ -51,6 +54,9 @@ If the type is not registered in the library then you can register it in Factory
      }
 ```
 
+See also : **``SafeContainer``**
+
+**
 
 ### Tests
 It's much appreciated that you test your code. There are three kind of tests for `SafeOrbit`:
