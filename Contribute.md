@@ -62,7 +62,7 @@ See also : **``SafeContainer``**
 It's much appreciated that you test your code. There are three kind of tests for `SafeOrbit`:
  1. **Unit tests :** Unit tests for the code/functionality of a single class. See suggestedpattern for creating unit testable classes. This library is aware of internal code of `SafeOrbit`.
  2. **Integration tests :** Tests where you test classes with satisfied dependencies and their integration. This library is not aware of internal code of `SafeOrbit`.
- 3. **Performance tests :** These are experimental tests and the results may vary for the computers. You can measure and test the performance of the classes for a goal.
+ 3. **Performance tests :** These are experimental tests and the results may vary for the computers. You can measure and test the performance of the classes for a goal. This library is not aware of internal code of `SafeOrbit`.
 
 ### Guidelines for exceptions
 All exceptions must be derived from `SafeOrbitException`.
