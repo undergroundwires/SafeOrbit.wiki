@@ -54,7 +54,7 @@ public class Class
      }
 ```
 
-See also : **``SafeContainer``**
+See also : ``SafeContainer``
 
 **
 
