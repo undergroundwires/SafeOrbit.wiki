@@ -6,11 +6,11 @@ Welcome to the SafeOrbit wiki!
     |  Exception serialization :     ✘     |     ✔    |
     |  GetNonZeroBytes(length) :     ✘     |     ✔    |
 
-### [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
+## [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
 - How to contribute?
 - Coding conventions
 
-#### Cryptography
+## Cryptography
 ### [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
 - Murmur32
 - SHA512
