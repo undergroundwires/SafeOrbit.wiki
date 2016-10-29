@@ -23,3 +23,8 @@
 
 ##### Retrieve the protected data
 `SecureString` is not retrievable, but `SafeString` is. You can use a built-in `SafeStringToStringMarshaler` class to do this. The marshaler is a disposable `string`, it promises the total removal of the data from the memory after disposing it. **Important :** `SafeStringToStringMarshaler` should be used very carefully it's probably not a good idea to reveal information in the memory even though it appears in milliseconds.
+
+#### Supported encodings
+* Ansii
+* Utf16LittleEndian
+* Utf16BigEndian
