@@ -11,7 +11,7 @@ Supported :
 - Should be seeded with [a strong random buffer](https://github.com/undergroundwires/SafeOrbit/wiki/Random). 
 - It passes the vector tests and is the true C# implementation.
 
-###
+### SHA512
 -  **Sha512Hasher** is the implementation of `ISafeHasher`.
 - One of the strongest hashing algorithms, if not the strongest.
 - It's much slower, and should be used for very sensitive data such as password.
