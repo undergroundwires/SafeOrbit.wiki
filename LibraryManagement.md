@@ -1,4 +1,3 @@
-## LibraryManagement
 `LibraryManagement` is a static class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
 
 ### StartEarly
