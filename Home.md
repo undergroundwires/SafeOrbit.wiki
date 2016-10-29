@@ -12,8 +12,8 @@ Welcome to the SafeOrbit wiki!
 
 ## Cryptography
 ### [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
-- [Murmur32](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers#murmur32)
-- [SHA512](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers#sha512)
+- Murmur32
+- SHA512
 
 ### [Random](https://github.com/undergroundwires/SafeOrbit/wiki/Random)
 - SafeRandom
