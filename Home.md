@@ -10,8 +10,7 @@ Welcome to the SafeOrbit wiki!
 - How to contribute?
 - Coding conventions
 
-### How to use?
-
+#### Cryptography
 ### [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
 - Murmur32
 - SHA512
