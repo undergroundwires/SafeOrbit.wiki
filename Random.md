@@ -15,6 +15,7 @@ What if your OS crypto random has in any way been undermined (for example, by a 
 * `SafeOrbit` `ThreadedSeedGeneratorRng` is a wrapper around bouncy castle `ThreadedSeedGenerator`, which collects 8x more data than necessary, and mixes it all together, to create hopefully one good output random stream.
 
 Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
+
     |                    AlgorithmName : bits per bit : elapsed sec : effective rate|
     |----------------------------------|--------------|-------------|---------------|
     |                       FastRandom :        0.999 :       0.006 :   1.47 MiB/sec|
@@ -41,7 +42,7 @@ Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
     |                    ticks bit #13 :        0.482 :      73.364 :    53.82 B/sec|
 
 ## Not yet supported
-- `ISafeRandom`'s `GetNonZeroBytes()` is not supported for .NET Core
+- `ISafeRandom`'s `GetNonZeroBytes()` is not yet supported for .NET Core
 
 ## How it works
 For random, combination of different entropy pools are used that includes [`RNGCryptoServiceProvider`](https://msdn.microsoft.com/en-us/library/system.security.cryptography.rngcryptoserviceprovider(v=vs.110).aspx). While **SafeRandom** gets the entropy dynamically, **FastRandom** uses a secure caching strategy.
