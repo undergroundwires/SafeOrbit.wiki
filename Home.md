@@ -1,7 +1,5 @@
 Welcome to the SafeOrbit wiki!
 
-### Comparisions for different platforms
-
     |                 Platform : .NET Core |  .NET 4.6 |
     |--------------------------------------|-----------|
     |            Full security :     ✔     |     ✔    |
