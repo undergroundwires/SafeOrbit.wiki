@@ -1,6 +1,6 @@
 *`SafeMemoryStream`* is a [FIFO](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) stream where it'll clear all of the read and written data. [Read more about FIFO on wiki]((InProgress))
 
-#### Your input buffer will be cleared on writing:
+* Your input buffer will be cleared on writing: *
 ```C#`
     using(var stream = new SafeMemoryStream())
     {
@@ -9,7 +9,7 @@
     }
 ```
 
-#### Your stream will be cleared on reading:
+* Your stream will be cleared on reading: *
 ```C#`
     using(var stream = new SafeMemoryStream())
     {
