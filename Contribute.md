@@ -21,7 +21,7 @@
 
 #### Suggested pattern
 
-`SafeOrbit` uses a very simple and easy way of achieving testability and leaving a parameterless constructor for the framework callers.
+`SafeOrbit` uses a very simple and easy way to achieving testability : internal constructors for dependencies/tests, parameterless constructors for production.
 
 1. You create your unit-testable internal constructor and inject dependencies **for internal test mode**:
 2. You inject the dependencies from constructors **for the production mode**. It allows the library user to use the simple constructors and makes the library take advantage of ``SafeContainer`` protection:
