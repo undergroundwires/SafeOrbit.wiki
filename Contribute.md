@@ -66,7 +66,7 @@ It's much appreciated that you test your code. There are three kind of tests for
 All exceptions must be derived from `SafeOrbitException`.
 
 ### Contact me
-Contact me at `undergroundwires@safeorb.it` for further more questions.
+Contact me at `undergroundwires@safeorb.it` for further questions.
 
 Enjoy coding!
 
