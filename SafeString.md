@@ -1,5 +1,5 @@
 ### SafeString : Protect your strings
-`SafeString` represents an encrypted string that's not leaked in the memory. It's modifiable and can work with [different encodings](#supported-encodings#).
+`SafeString` represents an encrypted string that's not leaked in the memory. It has more advantages than similiar classes because of the security design of the application. It's modifiable and can work with [different encodings](#supported-encodings#).
 
 **Example usage:**
 
