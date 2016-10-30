@@ -15,6 +15,15 @@
 
 #### SafeString vs [System.Security.SecureString](https://msdn.microsoft.com/en-us/library/system.security.securestring(v=vs.110).aspx) 
 
+|                              | SecureString | SafeString |
+|------------------------------|-------------|------------|
+|  Supports multiple encodings |      ✖      |     ✔      |
+|      Safely character insert |       ✖     |     ✔      |
+|      Safely character remove |       ✖     |     ✔      |
+|                Safely equals |       ✖     |     ✔      |
+|              Safely retrieve |       ✖     |     ✔      |
+|         Unlimited characters |       ✖     |     ✔      |
+
 ##### Safe to modify
 `SecureString` is only char appendable and you need to reveal the sensitive information in order to be able to modify it. But `SafeString` can be safely modified by inserting chars/strings/bytes, deleting, replacing and more.
 
