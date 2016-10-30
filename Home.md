@@ -1,5 +1,7 @@
 Welcome to the SafeOrbit wiki!
 
+# Differences between platforms
+
 |                 Platform | .NET Core |  .NET 4.6 |
 |--------------------------|-----------|-----------|
 |            Full security |     ✔     |     ✔    |
@@ -19,9 +21,9 @@ Welcome to the SafeOrbit wiki!
 ## Memory
 ### [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
 ### [SafeBytes](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
-### SafeObject
+### [SafeObject](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
 ### [SafeMemoryStream](https://github.com/undergroundwires/SafeOrbit/wiki/SafeMemoryStream)
-### InjectionDetector
+### [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
 
 ## Cryptography
 ### [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
