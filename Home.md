@@ -6,9 +6,21 @@ Welcome to the SafeOrbit wiki!
     |  Exception serialization :     ✘     |     ✔    |
     |  GetNonZeroBytes(length) :     ✘     |     ✔    |
 
-## [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
+# [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
 - How to contribute?
 - Coding conventions
+
+# Code
+
+## Library Management
+### Start Early
+### Change security settings
+
+## Memory
+### SafeString
+### SafeBytes
+### SafeObject
+### InjectionDetector
 
 ## Cryptography
 ### [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
