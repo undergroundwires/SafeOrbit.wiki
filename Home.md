@@ -12,9 +12,9 @@ Welcome to the SafeOrbit wiki!
 
 # Code
 
-## Library Management
-### Start Early
-### Change security settings
+## [Library Management](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement)
+- Start Early
+- Change security settings
 
 ## Memory
 ### SafeString
