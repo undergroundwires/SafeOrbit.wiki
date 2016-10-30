@@ -26,6 +26,10 @@ Welcome to the SafeOrbit wiki!
 ### [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
 
 ## Cryptography
+### [Encryption](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption)
+- AES-256
+- Blowfish
+
 ### [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
 - Murmur32
 - SHA512
