@@ -17,9 +17,10 @@ Welcome to the SafeOrbit wiki!
 - Change security settings
 
 ## Memory
-### SafeString
+### [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
 ### SafeBytes
 ### SafeObject
+### [SafeMemoryStream](https://github.com/undergroundwires/SafeOrbit/wiki/SafeMemoryStream)
 ### InjectionDetector
 
 ## Cryptography
