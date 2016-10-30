@@ -21,7 +21,7 @@ Welcome to the SafeOrbit wiki!
 ## Memory
 ### [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
 ### [SafeBytes](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
-### [SafeObject](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
+### [SafeObject](https://github.com/undergroundwires/SafeOrbit/wiki/SafeObject)
 ### [SafeMemoryStream](https://github.com/undergroundwires/SafeOrbit/wiki/SafeMemoryStream)
 ### [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
 
