@@ -14,7 +14,7 @@
             var customerId = safeObject.Object.Id; //returns 5 or alerts if any injection is detected
 ```
 
-#### Advanced usage
+## Advanced usage
 
 ### Alert channel
 
