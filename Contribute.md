@@ -33,11 +33,11 @@ public class Class
    private readonly IInjectedService _injectedService; //consume this
    internal Class(IInjectedService injectedService)
    {
-      _injectedService = injectedService;
+      _injectedService = injectedService; 
    }
    
    //for production mode 
-   public class { } : this(LibraryManagement.Factory.Get<IInjectedService>());
+   public class { } : this(LibraryManagement.Factory.Get<IInjectedService>()); 
 }
 ```
 
