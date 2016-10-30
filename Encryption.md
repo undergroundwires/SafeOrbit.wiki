@@ -17,7 +17,7 @@ Use it when you choose more security over performance (for most sensitive data).
 Use it when the performance is also important as security.
 It's implementation,**`Blowfish`**, passes vector tests and can use different cipher modes.
 
-**Do not use ECB** : The default `CBC` mode uses a random IV while `ECB` has no IV protection.
+The default `CBC` mode uses a random IV while `ECB` (**not recommended**) has no IV protection.
 
 #### Asynchronous encryption
 Encryption algorithms implement `ICryptoTransform` and write a sequence of bytes to the memory stream asynchronously in the [cryptostream](https://msdn.microsoft.com/en-us/library/hh472379(v=vs.110).aspx).
