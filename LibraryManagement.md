@@ -1,6 +1,9 @@
 `LibraryManagement` is a static class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
 
-### StartEarly
+* [StartEarly](#startearly-recommended)
+* [Change security settings](#change-security-settings)
+
+## StartEarly (recommended)
 
 **For better performance**, it's **highly recommended** to start the application early in your application start with this line :
 ```C#
@@ -11,7 +14,7 @@ The performance of the library can be improved by calling ``LibraryManagement.St
  
 You can also set a protection mode from the start, see [change security settings](#change-security-settings) below.
 
-### Change security settings
+## Change security settings
 
 **For better security** you can enable the inner class protection against memory injections. For client side applications that it's recommended to enable it but it might be unnecesessary  for a server running in a protected enviroment as it'll lower the performance.
 
