@@ -36,5 +36,3 @@ Welcome to the SafeOrbit wiki!
     * [MurmurHash (Murmur32)](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers#murmur32)
     * [SHA512](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers#sha512)
  * [Random](https://github.com/undergroundwires/SafeOrbit/wiki/Random)
-    * SafeRandom
-    * FastRandom
