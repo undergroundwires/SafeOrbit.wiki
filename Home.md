@@ -19,16 +19,16 @@ Welcome to the SafeOrbit wiki!
  * [Contact me](#contact-me)
 
 # Documentation
-* [Library Management](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement)
+* [**Library Management**](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement)
  * [StartEarly](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#startearly-recommended) **(recommended)**
  * [Change security settings](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#change-security-settings)
-* Memory
+* **Memory**
  * [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
  * [SafeBytes](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
  * [SafeObject](https://github.com/undergroundwires/SafeOrbit/wiki/SafeObject)
  * [SafeMemoryStream](https://github.com/undergroundwires/SafeOrbit/wiki/SafeMemoryStream)
  * [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
-* Cryptography
+* **Cryptography**
  * [Encryption](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption)
     * [AES-256](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption#aes-the-isafeencrpytor)
     * [Blowfish](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption#blowfish-the-ifastencryptor)
