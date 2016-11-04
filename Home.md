@@ -33,8 +33,8 @@ Welcome to the SafeOrbit wiki!
     * [AES-256](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption#aes-the-isafeencrpytor)
     * [Blowfish](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption#blowfish-the-ifastencryptor)
  * [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
-    * Murmur32
-    * SHA512
+    * [MurmurHash (Murmur32)](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers#murmur32)
+    * [SHA512](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers#sha512)
  * [Random](https://github.com/undergroundwires/SafeOrbit/wiki/Random)
     * SafeRandom
     * FastRandom
