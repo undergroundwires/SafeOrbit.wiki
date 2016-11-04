@@ -8,17 +8,17 @@ Welcome to the SafeOrbit wiki!
 |  Exception serialization |     ✖     |     ✔    |
 |  GetNonZeroBytes(length) |     ✖     |     ✔    |
 
-# Index
-* [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
- * [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
- * [Join the coding process](#join-the-coding-process)
-  * [Fork it](#fork-it)
-  * [Coding conventions](#coding-conventions)
-    * [Constructor injection](#constructor-injection)
-           * [Suggested pattern](#suggested-pattern)
-    * [Tests](#tests)
-  * [Contact me](#contact-me)
- * [Donate](#donate)
+# Contribute
+* [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
+* [Join the coding process](#join-the-coding-process)
+ * [Fork it](#fork-it)
+ * [Coding conventions](#coding-conventions)
+   * [Constructor injection](#constructor-injection)
+          * [Suggested pattern](#suggested-pattern)
+   * [Tests](#tests)
+ * [Contact me](#contact-me)
+
+# Documentation
 * [Library Management](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement)
  * [StartEarly](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#startearly-recommended) **(recommended)**
  * [Change security settings](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#change-security-settings)
