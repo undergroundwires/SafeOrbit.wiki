@@ -10,9 +10,18 @@ Welcome to the SafeOrbit wiki!
 
 # Index
 * [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
+ * [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
+ * [Join the coding process](#join-the-coding-process)
+  * [Fork it](#fork-it)
+  * [Coding conventions](#coding-conventions)
+    * [Constructor injection](#constructor-injection)
+           * [Suggested pattern](#suggested-pattern)
+    * [Tests](#tests)
+  * [Contact me](#contact-me)
+ * [Donate](#donate)
 * [Library Management](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement)
- * [*StartEarly*](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#startearly-recommended)
- * [*Change security settings*](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#change-security-settings)
+ * [StartEarly](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#startearly-recommended) **(recommended)**
+ * [Change security settings](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#change-security-settings)
 * Memory
  * [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
  * [SafeBytes](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
@@ -21,8 +30,8 @@ Welcome to the SafeOrbit wiki!
  * [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
 * Cryptography
  * [Encryption](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption)
-    * AES-256
-    * Blowfish
+    * [AES-256](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption#aes-the-isafeencrpytor)
+    * [Blowfish](https://github.com/undergroundwires/SafeOrbit/wiki/Encryption#blowfish-the-ifastencryptor)
  * [Hashers](https://github.com/undergroundwires/SafeOrbit/wiki/Hashers)
     * Murmur32
     * SHA512
