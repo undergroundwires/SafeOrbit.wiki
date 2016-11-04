@@ -6,7 +6,7 @@
    * [Constructor injection](#constructor-injection)
           * [Suggested pattern](#suggested-pattern)
    * [Tests](#tests)
- * [Contact me](#contact-me#)
+ * [Contact me](#contact-me)
 * [Donate](#donate)
 
 ## Join the coding process
