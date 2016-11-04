@@ -1,6 +1,12 @@
 # How to contribute
-* [Join the coding process](#suggested-pattern)
-* Open [issues](https://github.com/undergroundwires/safeOrbit/issues)
+* [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
+* [Join the coding process](#join-the-coding-process)
+ * [Fork it](#fork-it)
+ * [Coding conventions](#coding-conventions)
+   * [Constructor injection](#constructor-injection)
+          * [Suggested pattern](#suggested-pattern)
+   * [Tests](#tests)
+ * [Contact me](#contact-me#)
 * [Donate](#donate)
 
 ## Join the coding process
@@ -16,7 +22,7 @@
 
 ### Coding conventions
 
-#### Constructor injection
+### Constructor injection
 `SafeOrbit` uses a constructor injection pattern for more testability and inner security.
 
 #### Suggested pattern
@@ -62,15 +68,12 @@ It's much appreciated that you test your code. There are three kind of tests for
  2. **Integration tests :** Tests where you test classes with satisfied dependencies and their integration. This library is not aware of internal code of `SafeOrbit.IntegrationTests`.
  3. **Performance tests :** These are experimental tests and the results may vary for the computers. You can measure and test the performance of the classes against a target goal. `SafeOrbit.PerformanceTests` is **not** aware of internal code of `SafeOrbit`.
 
-### Guidelines for exceptions
-All exceptions must be derived from `SafeOrbitException`.
-
 ### Contact me
 Contact me at `undergroundwires@safeorb.it` for further questions.
 
 Enjoy coding!
 
-### Donate
+## Donate
 You can also support the project by buying me a coffee
 
 [![](https://raw.githubusercontent.com/undergroundwires/SafeOrbit/master/docs/img/paypal_donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CXXENGW8QMABC)
