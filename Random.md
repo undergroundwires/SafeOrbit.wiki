@@ -1,16 +1,21 @@
-Both **`SafeRandom`** and **`FastRandom`** are cryptographically secure random generators.
-
-## How to use
-Only use `SafeRandom` for keys and other things that don't require a large number of bytes quickly.  `FastRandom` for everything else.
-
-### Lower level : `RandomNumberGenerator`'s
-
-Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wrappers for `SafeRandomGenerator` and `FastRandomGenerator`. Both `SafeRandomGenerator` and `FastRandomGenerator` inherits `RandomNumberGenerator` and you can as well use them too, but they don't provide as much functionality as its `ICryptoRandom` wrappers.
+Both **`SafeRandom`** and **`FastRandom`** are cryptographically secure random generators. Only use `SafeRandom` for keys and other things that don't require a large number of bytes quickly. `FastRandom` for everything else.
 
 ## Why to use
 What if your OS crypto random has in any way been undermined (for example, by a nefarious government agency, or simple incompetence)?
 
 `SafeOrbit` guarantees not to reduce the strength of your crypto random. It has the ability to improve the strength of your crypto random. 
+
+## FastRandom
+**FastRandom** returns cryptographically strong random data. It's about 1000x times faster than **SafeRandom**.
+
+For general purposes, **FastRandom** is recommended because of its performance characteristics, but for extremely strong keys and other things that don't require a large number of bytes quickly,  **SafeRandom** is recommended instead.
+
+## SafeRandom
+**SafeRandom** returns cryptographically strong random data, never to exceed the number of bytes available from the specified entropy sources.  This can cause slow generation, and is recommended only for generating extremely strong keys and other things that don't require a large number of bytes quickly.  This is CPU intensive. For general purposes, see **FastRandom** instead.
+
+## Lower levels : `RandomNumberGenerator`'s
+
+Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wrappers for `SafeRandomGenerator` and `FastRandomGenerator`. Both `SafeRandomGenerator` and `FastRandomGenerator` inherits `RandomNumberGenerator` and you can as well use them too, but they don't provide as much functionality as its `ICryptoRandom` wrappers.
 
 ## RNG Comparisons
 * The OS crypto API is obviously the fastest, and very strong, except perhaps if the OS or hardware manufacturers have backdoor'd it.  So it should always be used, but not exclusively.
@@ -44,12 +49,6 @@ Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
     |                    ticks bit #11 |        0.912 |      73.364 |   101.89 B/sec|
     |                    ticks bit #12 |        0.703 |      73.364 |    78.55 B/sec|
     |                    ticks bit #13 |        0.482 |      73.364 |    53.82 B/sec|
-
-## GetNonZeroBytes
-
-`GetNonZeroBytes(length)` for `SafeRandom` is returns byte array without any zero bytes.
-
-`ISafeRandom`'s `GetNonZeroBytes()` is not yet supported for .NET Core.
 
 ## How it works
 For random, combination of different entropy pools are used that includes [`RNGCryptoServiceProvider`](https://msdn.microsoft.com/en-us/library/system.security.cryptography.rngcryptoserviceprovider(v=vs.110).aspx). While **SafeRandom** gets the entropy dynamically, **FastRandom** uses a secure caching strategy.
