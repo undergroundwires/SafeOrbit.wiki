@@ -22,8 +22,8 @@ Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
 
     |                    AlgorithmName : bits per bit : elapsed sec : effective rate|
     |----------------------------------|--------------|-------------|---------------|
-    |                       FastRandom :        0.999 :       0.006 :   1.47 MiB/sec|
-    |                       SafeRandom :        1.000 :      36.799 :   222.61 B/sec|
+    |              FastRandomGenerator :        0.999 :       0.006 :   1.47 MiB/sec|
+    |              SafeRandomGenerator :        1.000 :      36.799 :   222.61 B/sec|
     |   SystemRNGCryptoServiceProvider :        0.999 :       0.002 :   4.89 MiB/sec|
     |         RNGCryptoServiceProvider :        1.000 :       0.001 :   9.08 MiB/sec|
     |         ThreadedSeedGeneratorRNG :        0.984 :       2.047 :   3.94 KiB/sec|
