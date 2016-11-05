@@ -25,7 +25,7 @@ Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wr
 
 Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
 
-    |                    AlgorithmName : bits per bit : elapsed sec : effective rate|
+    |                    AlgorithmName | bits per bit | elapsed sec | effective rate|
     |----------------------------------|--------------|-------------|---------------|
     |              FastRandomGenerator |        0.999 |       0.006 |   1.47 MiB/sec|
     |              SafeRandomGenerator |        1.000 |      36.799 |   222.61 B/sec|
