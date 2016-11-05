@@ -3,6 +3,10 @@ Both **`SafeRandom`** and **`FastRandom`** are cryptographically secure random g
 ## How to use
 Only use `SafeRandom` for keys and other things that don't require a large number of bytes quickly.  `FastRandom` for everything else.
 
+### Lower level `RandomNumberGenerator`'s
+
+Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wrappers for `SafeRandomGenerator` and `FastRandomGenerator`. Both `SafeRandomGenerator` and `FastRandomGenerator` inherits `RandomNumberGenerator` and you can as well use them too, but they don't provide as much functionality as its `ICryptoRandom` wrappers.
+
 ## Why to use
 What if your OS crypto random has in any way been undermined (for example, by a nefarious government agency, or simple incompetence)?
 
