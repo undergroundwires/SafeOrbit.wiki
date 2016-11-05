@@ -1,4 +1,4 @@
-`LibraryManagement` is a static class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
+`LibraryManagement` is a singleton class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
 
 * [StartEarly](#startearly-recommended)
 * [Change security settings](#change-security-settings)
@@ -7,7 +7,7 @@
 
 **For better performance**, it's **highly recommended** to start the application early in your application start with this line :
 ```C#
- LibraryManagement.StartEary();
+ LibraryManagement.Current.StartEary();
 ```
 
 The performance of the library can be improved by calling ``LibraryManagement.StartEarly()`` method during the start of the application. This methods runs some inner ``StartEarlyTask``s that does the necesessary calculations early on, creates objects, starts filling entropy pools.
@@ -23,7 +23,7 @@ Self protection for **SafeOrbit** is off by default. When self protection is set
 You can change change the protection mode any time you'd like:
 
 ```C#
- LibraryManagement.ProtectionMode = SafeContainerProtectionMode.FullProtection;
+ LibraryManagement.Current.ProtectionMode = SafeContainerProtectionMode.FullProtection;
 ```
 
 **SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](#SafeContainer#) that provides injection detection.
