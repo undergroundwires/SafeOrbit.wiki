@@ -68,6 +68,19 @@ It's much appreciated that you test your code. There are three kind of tests for
  2. **Integration tests :** Tests where you test classes with satisfied dependencies and their integration. This library is not aware of internal code of `SafeOrbit.IntegrationTests`.
  3. **Performance tests :** These are experimental tests and the results may vary for the computers. You can measure and test the performance of the classes against a target goal. `SafeOrbit.PerformanceTests` is **not** aware of internal code of `SafeOrbit`.
 
+### Strong Name Signing
+All SafeOrbit assemblies are [strong-named](http://msdn.microsoft.com/en-us/library/wd40t7ad.aspx).
+
+The private key is not shared in the repository and the signing only occurs on `RELEASE` builds. As long as you build to `DEBUG` you'll be able to compile and run your code.
+
+It's done for two reasons :
+
+1. _Identity_. To maintain type identity with previous versions of our assemblies that's been shipped as various versions. It provides the ability to consume and run libraries built against the previous identities.
+
+2. _Compatibility_. To enable assemblies to be referenced by strong-named assemblies
+
+2. _Centralization_. You're free to modify and/or use SafeOrbit's code anywhere. However I want to centralize the publishing of the library to ensure the quality.
+
 ### Contact me
 Contact me at `undergroundwires@safeorb.it` for further questions.
 
