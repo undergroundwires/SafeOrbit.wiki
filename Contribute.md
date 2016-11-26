@@ -47,7 +47,7 @@ public class Class
 }
 ```
 
-3. If the type is not registered in the library then you must register it in **``FactoryBootstrapper.cs``** as following :+1: 
+3. If the type is not registered in the library then you must register it in **``FactoryBootstrapper.cs``** as following : 
 ```C#
     public class FactoryBootstrapper
     {
