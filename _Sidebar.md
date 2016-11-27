@@ -1,7 +1,7 @@
 * [Home](https://github.com/undergroundwires/SafeOrbit/wiki/)
 * [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
 * Documentation
- * [Library management](https://github.com/undergroundwires/SafeOrbit/wiki/Library-Management)
+ * [Library settings](https://github.com/undergroundwires/SafeOrbit/wiki/Library-Management)
  * Memory
     * [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
     * [SafeBytes](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
