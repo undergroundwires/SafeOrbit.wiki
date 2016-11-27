@@ -2,7 +2,7 @@ Welcome to the SafeOrbit wiki!
 
 # Differences between platforms
 
-|                 Platform | .NET Core |  .NET 4.6 |
+|                 Platform | .NET Core | .NET 4.5+ |
 |--------------------------|-----------|-----------|
 |            Full security |     ✔     |     ✔    |
 |  Exception serialization |     ✖     |     ✔    |
