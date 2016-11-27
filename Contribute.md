@@ -67,6 +67,7 @@ It's much appreciated that you test your code. There are three kind of tests for
  1. **Unit tests :** Unit tests for the code/functionality of a single class. See [suggested pattern](#suggested+pattern) for creating unit testable classes. `SafeOrbit.UnitTests` is aware of internal code of `SafeOrbit`.
  2. **Integration tests :** Tests where you test classes with satisfied dependencies and their integration. This library is not aware of internal code of `SafeOrbit.IntegrationTests`.
  3. **Performance tests :** These are experimental tests and the results may vary for the computers. You can measure and test the performance of the classes against a target goal. `SafeOrbit.PerformanceTests` is **not** aware of internal code of `SafeOrbit`.
+ 4. **Test apps :** They exist in tests/apps folder and they're stand-alone app's that tests and shows data.
 
 ### Strong name signing
 All SafeOrbit assemblies are [strong-named](http://msdn.microsoft.com/en-us/library/wd40t7ad.aspx).
