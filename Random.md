@@ -23,7 +23,7 @@ Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wr
 * `SafeOrbit` `ThreadSchedulerRng` seems to produce good entropy, but rather slowly.
 * `SafeOrbit` `ThreadedSeedGeneratorRng` is a wrapper around bouncy castle `ThreadedSeedGenerator`, which collects 8x more data than necessary, and mixes it all together, to create hopefully one good output random stream.
 
-Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
+** Sample Performance ** (Max OSX 10.9.4 Mavericks, Intel Core i5)
 
 |                    AlgorithmName | bits per bit | elapsed sec | effective rate |
 |----------------------------------|--------------|-------------|----------------|
@@ -49,6 +49,8 @@ Sample Performance (Max OSX 10.9.4 Mavericks, Intel Core i5)
 |                    ticks bit #11 |        0.912 |      73.364 |   101.89 B/sec |
 |                    ticks bit #12 |        0.703 |      73.364 |    78.55 B/sec |
 |                    ticks bit #13 |        0.482 |      73.364 |    53.82 B/sec |
+
+See to run the tests : [RandomComparisonApp](https://github.com/undergroundwires/SafeOrbit/tree/master/src/tests/apps/RandomComparisonApp)
 
 ## How it works
 For random, combination of different entropy pools are used that includes [`RNGCryptoServiceProvider`](https://msdn.microsoft.com/en-us/library/system.security.cryptography.rngcryptoserviceprovider(v=vs.110).aspx). While **SafeRandom** gets the entropy dynamically, **FastRandom** uses a secure caching strategy.
