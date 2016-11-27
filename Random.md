@@ -50,7 +50,7 @@ Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wr
 |                    ticks bit #12 |        0.703 |      73.364 |    78.55 B/sec |
 |                    ticks bit #13 |        0.482 |      73.364 |    53.82 B/sec |
 
-See to run the tests : [RandomComparisonApp](https://github.com/undergroundwires/SafeOrbit/tree/master/src/tests/apps/RandomComparisonApp)
+See [RandomComparisonApp](https://github.com/undergroundwires/SafeOrbit/tree/master/src/tests/apps/RandomComparisonApp)
 
 ## How it works
 For random, combination of different entropy pools are used that includes [`RNGCryptoServiceProvider`](https://msdn.microsoft.com/en-us/library/system.security.cryptography.rngcryptoserviceprovider(v=vs.110).aspx). While **SafeRandom** gets the entropy dynamically, **FastRandom** uses a secure caching strategy.
