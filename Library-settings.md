@@ -1,4 +1,4 @@
-`SafeOrbitCore` is a singleton class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
+**`SafeOrbitCore`** is a singleton class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
 
 * [StartEarly (recommended)](#startearly-recommended)
 * [Change security settings](#change-security-settings)
