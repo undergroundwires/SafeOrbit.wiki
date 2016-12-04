@@ -37,3 +37,7 @@
 * Ansii
 * Utf16LittleEndian
 * Utf16BigEndian
+
+#### Further insight:
+* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeBytes/SafeBytesTests.cs)
+* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeBytes/SafeBytesTests.cs)
