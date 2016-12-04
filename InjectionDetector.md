@@ -38,3 +38,7 @@ You can use the `InitialSafeObjectSettings` class to set an existing instance of
 ```
 
 You can change the protection level depending on an object. For example if your object is stateless, there is no reason to protect the state and you can set the protection mode initially to `SafeObjectProtectionMode.JustCode` or use `safeObject.SetProtectionMode(SafeObjectProtectionMode.JustCode)` dynamically.
+
+#### Further insight:
+* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/InjectionDetector/InjectionDetectorTests.cs) (example usages)
+* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/InjectionDetector/InjectionDetectorTests.cs) (expected behavior)
