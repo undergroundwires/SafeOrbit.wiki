@@ -40,4 +40,4 @@
 
 #### Further insight:
 * [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeString/SafeStringTests.cs) (example usages)
-* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/SafeString/SafeBytes/SafeStringTests.cs) (expected behavior)
+* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeString/SafeStringTests.cs) (expected behavior)
