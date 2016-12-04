@@ -2,10 +2,11 @@
 * [How to use](#how-to-use)
  * [Change security settings](#change-security-settings)
 * [How it works internally](#how-it-works-internally)
+* [Further insight](#further-insight)
 
 ## How to use
 
-## Change security settings
+### Change security settings
 
 The security mode any of the `SafeContainer` can be disabled via calling `container.SetProtectionMode(SafeContainerProtectionMode.NonProtection)` for the instance. It can also be re-enabled by calling `container.SetProtectionMode(SafeContainerProtectionMode.FullProtection)`.
 
@@ -19,3 +20,7 @@ Each stamp is hashed with salts. Stamps are created depending of the instance li
 **`SafeContainer`** protects the stamps via (`SafeObject`)[https://github.com/undergroundwires/SafeOrbit/wiki/SafeObject] instance.
 
 It uses (`InjectionProtector`)[https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector] to protect its instances and instance creation logic. 
+
+## Further insight:
+* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeContainer/SafeContainerTests.cs) (example usages)
+* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeContainer/SafeContainerTests.cs) (expected behavior)
