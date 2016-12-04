@@ -39,5 +39,5 @@
 * Utf16BigEndian
 
 #### Further insight:
-* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeString/SafeStringTests.cs) (example usages)
+* [Integration tests](../src/tests/IntegrationTests/Memory/SafeString/SafeStringTests.cs) (example usages)
 * [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeString/SafeStringTests.cs) (expected behavior)
