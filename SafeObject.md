@@ -37,3 +37,8 @@ You can even change/disable the protection mode dynamically.
        //SafeObject will never alert when it's not protected.
        var willAlert = safeObject.CanAlert; //returns false as the instance will only alert when it's protected.
 ```
+
+
+#### Further insight:
+* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeObject/SafeObjectTests.cs) (example usages)
+* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeObject/SafeObjectTests.cs) (expected behavior)
