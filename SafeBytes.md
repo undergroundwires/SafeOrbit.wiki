@@ -26,5 +26,5 @@ Those id's allow equality checks without revealing the real data in the memory (
 Creation of a new `SafeByte` instance is costly, therefore SafeOrbit caches them in the memory (using their id's as keys) and protect their code and state against memory injections. It's **recommended** to call **StartEarly** in your application to do this caching at application start.
 
 #### Further insight:
-* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeBytes/SafeBytesTests.cs)
-* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeBytes/SafeBytesTests.cs)
+* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeBytes/SafeBytesTests.cs) (for example usages)
+* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeBytes/SafeBytesTests.cs) (for expected behavior)
