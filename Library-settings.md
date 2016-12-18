@@ -16,11 +16,13 @@ You can also set a protection mode from the start, see [change security settings
 
 ## Change security settings
 
+**SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](#SafeContainer#) that provides injection detection.
+
 Memory injection is enabled as default. It provides self security on client side applications, but on a protected server disabling the memory injection for more performance is recommended.
 
 Run this on application start on your server to disable memory injection:
 ```C#
- SafeOrbitCore.Current.Factory.ProtectionMode = SafeContainerProtectionMode.No protection;
+ SafeOrbitCore.Current.Factory.ProtectionMode = SafeContainerProtectionMode.NoProtection;
 ```
 
 **For better security** inner class protection against memory injections are enabled as default. For client side applications that it's recommended to enable it but it might be unnecessary for a server running in a protected environment as it'll lower the performance.
@@ -33,4 +35,9 @@ You can change change the protection mode any time you'd like:
  SafeOrbitCore.Current.Factory.ProtectionMode = SafeContainerProtectionMode.FullProtection;
 ```
 
-**SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](#SafeContainer#) that provides injection detection.
+
+
+### Read more
+
+* InjectionDetector
+
