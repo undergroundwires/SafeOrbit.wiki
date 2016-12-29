@@ -1,9 +1,18 @@
 Both **`SafeRandom`** and **`FastRandom`** are cryptographically secure random generators. Only use `SafeRandom` for keys and other things that don't require a large number of bytes quickly. `FastRandom` for everything else.
 
-## Why to use
+## Why
 What if your OS crypto random has in any way been undermined (for example, by a nefarious government agency, or simple incompetence)?
 
 `SafeOrbit` guarantees not to reduce the strength of your crypto random. It has the ability to improve the strength of your crypto random. 
+
+## What
+**SafeOrbit** distrustfully takes a bunch of supposed random sources, and mixes them in such a way to produce output which is no less random than the cumulative randomness of all the combined inputs, and yet any input being non-random or even actively malicious cannot undermine the cryptographic strength of the **SafeOrbit** Random output.
+
+**SafeOrbit** provides two main classes for random number generation:
+1. [SafeRandom](#saferandom)
+2. [FastRandom](#fastrandom)
+
+The first one, *SafeRandom* draws entropy from available entropy sources, and mixes them together as described below, to eliminate or reduce the risk of any individual entropy source failing (being predictable or even controlled by an adversary). *SafeRandom* will never return more bytes than what it collected from entropy sources, which means it can be slow (typically a few hundred bytes per second). The second main class, *FastRandom* uses a PRNG, which is seeded and regularly reseeded by *SafeRandom*. As long as no weaknesses exist in the underlying PRNG, the output of *FastRandom* is pure random just as the output of *SafeRandom*, yet *FastRandom* is very fast - typically generating several MB per second.
 
 ## FastRandom
 **FastRandom** returns cryptographically strong random data. It's about 1000x times faster than **SafeRandom**.
