@@ -12,7 +12,7 @@ What if your OS crypto random has in any way been undermined (for example, by a 
 1. [SafeRandom](#saferandom)
 2. [FastRandom](#fastrandom)
 
-The first one, *SafeRandom* draws entropy from available entropy sources, and mixes them together as described below, to eliminate or reduce the risk of any individual entropy source failing (being predictable or even controlled by an adversary). *SafeRandom* will never return more bytes than what it collected from entropy sources, which means it can be slow (typically a few hundred bytes per second). The second main class, *FastRandom* uses a PRNG, which is seeded and regularly reseeded by *SafeRandom*. As long as no weaknesses exist in the underlying PRNG, the output of *FastRandom* is pure random just as the output of *SafeRandom*, yet *FastRandom* is very fast - typically generating several MB per second.
+The first one, **SafeRandom** draws entropy from available entropy sources, and mixes them together as described below, to eliminate or reduce the risk of any individual entropy source failing (being predictable or even controlled by an adversary). **SafeRandom** will never return more bytes than what it collected from entropy sources, which means it can be slow (typically a few hundred bytes per second). The second main class, **FastRandom** uses a PRNG, which is seeded and regularly reseeded by **SafeRandom**. As long as no weaknesses exist in the underlying PRNG, the output of **FastRandom** is pure random just as the output of **SafeRandom**, yet **FastRandom** is very fast - typically generating several MB per second.
 
 ## FastRandom
 **FastRandom** returns cryptographically strong random data. It's about 1000x times faster than **SafeRandom**.
@@ -63,3 +63,19 @@ See : [RandomComparisonApp](https://github.com/undergroundwires/SafeOrbit/tree/m
 
 ## How it works
 For random, combination of different entropy pools are used that includes [`RNGCryptoServiceProvider`](https://msdn.microsoft.com/en-us/library/system.security.cryptography.rngcryptoserviceprovider(v=vs.110).aspx). While **SafeRandom** gets the entropy dynamically, **FastRandom** uses a secure caching strategy.
+
+### Architecture in Detail
+
+SafeOrbit can guarantee it will only improve the quality of crypto random. 
+
+Let's hypothetically suppose a nefarious government agency (or simple incompetence) has undermined your OS crypto random provider.  To you, the output looks random.  You have been told this output is cryptographically strong random.  But the hypothetical nefarious agency (or just some kid on the internet) has some secret way of guessing the supposedly random values generated on your system.  What you can do to improve your security is to pull supposedly random data from different sources, mix them all together, and as long as *any* of them is effectively random (as a key to OTP), then your output is effectively random (as a OTP ciphertext).
+
+* Let there be an arbitrary number of supposedly crypto random sources, or entropy sources, named A, B, C, ...  Let us distrust their entropic integrity or usefulness as cryptographic entropy sources.
+* Choose a secure crypto hash function, or a suite of hash functions, with output size m.
+* When a user requests n bytes of random data, repeat this process for every m bytes requested:
+    * Read m bytes from each of the sources A, B, C, ...
+    * Compare each of them against each other for equality, and eliminate any duplicates.
+    * Generate hashes A', B', C', ...  The hash functions used for each may be different from each other, and/or may be chained or mixed, provided they are all considered unbroken cryptographic hash functions, with the same output size m.
+    * Combine the hashes A', B', C', ... via XOR, and return the result to the user, up to the number of bytes requested.
+
+This is the architecture behind SafeOrbit.Random.  By comparison, FastRandom is a simple wrapper around a PRNG, which uses SafeRandom for seed material.
