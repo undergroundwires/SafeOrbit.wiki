@@ -19,9 +19,9 @@ Welcome to the SafeOrbit wiki!
  * [Contact me](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute#contact-me)
 
 # Documentation
-* [**Library Management**](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement)
- * [StartEarly](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#startearly-recommended) **(recommended)**
- * [Change security settings](https://github.com/undergroundwires/SafeOrbit/wiki/LibraryManagement#change-security-settings)
+* [**Library Settings**](https://github.com/undergroundwires/SafeOrbit/wiki/Library-settings)
+ * [StartEarly](https://github.com/undergroundwires/SafeOrbit/wiki/Library-settings#startearly-recommended) **(recommended)**
+ * [Change security settings](https://github.com/undergroundwires/SafeOrbit/wiki/Library-settings#change-security-settings)
 * **Memory**
  * [SafeString](https://github.com/undergroundwires/SafeOrbit/wiki/SafeString)
  * [SafeBytes](https://github.com/undergroundwires/SafeOrbit/wiki/SafeBytes)
