@@ -16,7 +16,7 @@ You can also set a protection mode from the start, see [change security settings
 
 ## Change security settings
 
-**SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](#SafeContainer#) that provides injection detection.
+**SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](https://github.com/undergroundwires/SafeOrbit/wiki/SafeContainer) that provides injection detection.
 
 Memory injection is enabled as default. It provides self security on client side applications, but on a protected server disabling the memory injection for more performance is recommended.
 
@@ -38,6 +38,5 @@ You can change change the protection mode any time you'd like:
 
 
 ### Read more
-
-* InjectionDetector
-
+* [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
+* [SafeContainer](https://github.com/undergroundwires/SafeOrbit/wiki/SafeContainer)
