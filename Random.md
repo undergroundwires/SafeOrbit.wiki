@@ -79,3 +79,9 @@ Let's hypothetically suppose a nefarious government agency (or simple incompeten
     * Combine the hashes A', B', C', ... via XOR, and return the result to the user, up to the number of bytes requested.
 
 This is the architecture behind SafeOrbit.Random.  By comparison, FastRandom is a simple wrapper around a PRNG, which uses SafeRandom for seed material.
+
+### See Also
+Bouncy Castle C# API
+* [Homepage](http://www.bouncycastle.org/csharp/)
+* [Git](https://github.com/bcgit/bc-csharp)
+  
