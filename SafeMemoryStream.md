@@ -16,6 +16,6 @@
          var buffer = new byte[] {5, 10, 15, 20, 25, 30};
          sut.Write(buffer,0, buffer.Length);
          var firstThreeBytes = new byte[3];
-         sut.Read(firstThreeBytes ,0, 3); // The first three bytes in the buffer will be cleared and the length of the stream will be reduced directly after those bytes are read.
+         sut.Read(firstThreeBytes ,0, 3); // first three bytes will be cleared & length of the stream will be reduced
     }
 ```
