@@ -4,7 +4,7 @@
  * [Fork it](#fork-it)
  * [Coding conventions](#coding-conventions)
    * [Constructor injection](#constructor-injection)
-          * [Suggested pattern](#suggested-pattern)
+    * [Suggested pattern](#suggested-pattern)
    * [Tests](#tests)
  * [Contact me](#contact-me)
 * [Donate](#donate)
