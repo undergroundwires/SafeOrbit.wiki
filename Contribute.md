@@ -72,15 +72,15 @@ It's much appreciated that you test your code. There are three kind of tests for
 ### Strong name signing
 All SafeOrbit assemblies are [strong-named](http://msdn.microsoft.com/en-us/library/wd40t7ad.aspx).
 
-The private key is not shared in the repository and the signing only occurs on `RELEASE` builds. As long as you build to `DEBUG` you'll be able to compile and run your code.
+The assemblies are only signed for `RELEASE` builds.
 
-It's done for two reasons :
+The reasoning is that:
 
-1. _Identity_. To maintain type identity with previous versions of our assemblies that's been shipped as various versions. It provides the ability to consume and run libraries built against the previous identities.
+1. _Identity_. To maintain type identity with previous versions of our assemblies that's been shipped as various versions. It provides the ability to consume and run libraries built against the previous identities. It allows to load two versions of the same assembly within the same process, allowing users to use two versions of the same class without collisions.
 
 2. _Compatibility_. To enable assemblies to be referenced by strong-named assemblies
 
-2. _Centralization_. You're free to modify and/or use SafeOrbit's code anywhere. However I want to centralize the publishing of the library to ensure the quality.
+The private key is checked in the repository. It's a common misconception to take signing assemblies as a security practices but they are used for identity rather than security. A strong name helps to provide a unique identity for an assembly. The purpose of strong named assemblies is to be able to differentiate among versions of the same assembly, not to determine the creator of it.  
 
 ### Contact me
 Contact me at `undergroundwires@safeorb.it` for further questions.
