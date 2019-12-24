@@ -2,11 +2,12 @@ Welcome to the SafeOrbit wiki!
 
 # Differences between platforms
 
-|                 Platform | .NET Core | .NET 4.5+ |
-|--------------------------|-----------|-----------|
-|            Full security |     ✔     |     ✔    |
-|  Exception serialization |     ✖     |     ✔    |
-|  GetNonZeroBytes(length) |     ✖     |     ✔    |
+
+|                 Platform |  .NET 4.5+   | .NET Std 2.0 | .NET Std 1.6 |
+|-------------------------:|:------------:|:------------:|:-----------:|
+|            Full security |     ✔        |       ✔     |       ✔     |
+|  Exception serialization |     ✔        |       ✔     |       ✖     |
+|   Non zero bytes randoms |     ✔        |       ✔     |       ✖     |
 
 # [Contribute](https://github.com/undergroundwires/SafeOrbit/wiki/Contribute)
 * [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
