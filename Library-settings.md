@@ -1,17 +1,18 @@
+# Library settings
+
 **`SafeOrbitCore`** is a singleton class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
 
-* [StartEarly (recommended)](#startearly-recommended)
-* [Change security settings](#change-security-settings)
+- [Library settings](#library-settings)
+  - [StartEarly (recommended)](#startearly-recommended)
+  - [Change security settings](#change-security-settings)
+    - [Read more](#read-more)
 
 ## StartEarly (recommended)
 
-**For better performance**, it's **highly recommended** to start the application early in your application start with this line :
-```C#
- SafeOrbitCore.Current.StartEarly();
-```
+**For better performance**, it's **highly recommended** to start the application early in your application start with `SafeOrbitCore.Current.StartEarly();`.
 
-The performance of the library can be improved by calling `SafeOrbitCore.StartEarly()`` method during the start of the application. This methods runs some inner ``StartEarlyTask``s that does the necesessary calculations early on, creates objects, starts filling entropy pools.
- 
+The performance of the library can be improved by calling `SafeOrbitCore.Current.StartEarly()` method during the start of the application. This methods runs some inner ``StartEarlyTask``s that does the necessary calculations early on, creates objects, starts filling entropy pools.
+
 You can also set a protection mode from the start, see [change security settings](#change-security-settings) below.
 
 ## Change security settings
@@ -21,6 +22,7 @@ You can also set a protection mode from the start, see [change security settings
 Memory injection is enabled as default. It provides self security on client side applications, but on a protected server disabling the memory injection for more performance is recommended.
 
 Run this on application start on your server to disable memory injection:
+
 ```C#
  SafeOrbitCore.Current.Factory.ProtectionMode = SafeContainerProtectionMode.NoProtection;
 ```
@@ -35,8 +37,7 @@ You can change change the protection mode any time you'd like:
  SafeOrbitCore.Current.Factory.ProtectionMode = SafeContainerProtectionMode.FullProtection;
 ```
 
-
-
 ### Read more
-* [InjectionDetector](https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector)
-* [SafeContainer](https://github.com/undergroundwires/SafeOrbit/wiki/SafeContainer)
+
+- [InjectionDetector](./InjectionDetector.md)
+- [SafeContainer](./SafeContainer.md)

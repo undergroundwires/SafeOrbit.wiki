@@ -1,10 +1,13 @@
+# SafeObject
+
 **SafeObject** represents an object that can **detect and alert** memory injections to itself.
 
 **`SafeObject`** is a class that provides locking pattern to access object in a thread safe matter. It uses `IInjectionProtector` internally that checks if the object is safe (not injected in the memory) on each access to the object. The security mode can be changed dynamically or in the constructor.
 
-**Caution** : This class should not be used for strings or binaries (`byte[]`). Use the better classes that's specificialyl designed for this puproses : `SafeString` and `SafeBytes`.
+**Caution** : This class should not be used for strings or binaries (`byte[]`). Use the better classes that's specifically designed for this purposes : `SafeString` and `SafeBytes`.
 
-#### Usage
+## Usage
+
 ```C#
             var safeObject = new SafeObject<Customer>(/*leaving default instance empty in constructor to get a new instance*/);
             //you can alternatively use an existing instance to protect: new SafeObject&lt;TObject&gt;(new InitialSafeObjectSettings(initialValue, true));
@@ -14,9 +17,9 @@
             var customerId = safeObject.Object.Id; //returns 5 or alerts if any injection is detected
 ```
 
-## Advanced usage
+### Advanced usage
 
-### Alert channel
+#### Alert channel
 
 You can specify the channel that `SafeObject` will notify you about the detections.
 
@@ -28,7 +31,7 @@ You can specify the channel that `SafeObject` will notify you about the detectio
             safeObject.AlertChannel = InjectionAlertChannel.DebugWrite; //any detected injections will be alerted using the alert channel
 ```
 
-### Disable tracking
+#### Disable tracking
 
 You can even change/disable the protection mode dynamically.
 
@@ -38,7 +41,7 @@ You can even change/disable the protection mode dynamically.
        var willAlert = safeObject.CanAlert; //returns false as the instance will only alert when it's protected.
 ```
 
+## See also
 
-#### Further insight:
 * [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeObject/SafeObjectTests.cs) (example usages)
 * [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeObject/SafeObjectTests.cs) (expected behavior)
