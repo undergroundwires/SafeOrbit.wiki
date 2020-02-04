@@ -22,11 +22,10 @@ SafeBytes encryption has different levels. The first level is to have cryptologi
 
 `SafeByte` holds instructions to decrypt the encryption of a single `byte`. The encrypted data (representing a single byte) is not visible in the memory.
 
-Those id's allow equality checks without revealing the real data in the memory (pretty common memory leak, see **.NET**'s [`System.Security.SecureString`](https://msdn.microsoft.com/en-us/library/system.security.securestring%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396) or [`ProtectedData`](https://github.com/huahang/KeePass/blob/master/KeePassLibSD/ProtectedData.cs) from [**KeePass**](https://github.com/huahang/KeePass)). 
+Those id's allow equality checks without revealing the real data in the memory (pretty common memory leak, see **.NET**'s [`System.Security.SecureString`](https://msdn.microsoft.com/en-us/library/system.security.securestring%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396) or [`ProtectedData`](https://github.com/huahang/KeePass/blob/master/KeePassLibSD/ProtectedData.cs) from [**KeePass**](https://github.com/huahang/KeePass)).
 
 Creation of a new `SafeByte` instance is costly, therefore SafeOrbit caches them in the memory (using their id's as keys) and protect their code and state against memory injections. It's **recommended** to call **StartEarly** in your application to do this caching at application start.
 
 ## See also
 
-* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeBytes/SafeBytesTests.cs) (example usages)
-* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeBytes/SafeBytesTests.cs) (expected behavior)
+- [SafeString](./SafeString)

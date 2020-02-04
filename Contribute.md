@@ -1,14 +1,14 @@
 # How to contribute
 
-* [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
-* [Join the coding process](#join-the-coding-process)
-  * [Fork it](#fork-it)
-  * [Coding conventions](#coding-conventions)
-    * [Constructor injection](#constructor-injection)
-    * [Suggested pattern](#suggested-pattern)
-  * [Tests](#tests)
-* [Contact me](#contact-me)
-* [Donate](#donate)
+- [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
+- [Join the coding process](#join-the-coding-process)
+  - [Fork it](#fork-it)
+  - [Coding conventions](#coding-conventions)
+    - [Constructor injection](#constructor-injection)
+    - [Suggested pattern](#suggested-pattern)
+  - [Tests](#tests)
+- [Contact me](#contact-me)
+- [Donate](#donate)
 
 ## Join the coding process
 
@@ -62,25 +62,25 @@
       }
    ```
 
-See also : [SafeContainer](./SafeContainer.md)
+See also : [SafeContainer](./SafeContainer)
 
 ### Tests
 
 It's much appreciated that you test your code. There are three kind of tests for `SafeOrbit`:
 
 1. **Unit tests**
-    * Unit tests for the code/functionality of a single class.
-    * See [suggested pattern](#suggested+pattern) for creating unit testable classes.
-    * The project is aware of internal code of `SafeOrbit`.
+    - Unit tests for the code/functionality of a single class.
+    - See [suggested pattern](#suggested+pattern) for creating unit testable classes.
+    - The project is aware of internal code of `SafeOrbit`.
 2. **Integration tests**
-    * Tests where you test classes with satisfied dependencies and their integration.
-    * This library is not aware of internal code of `SafeOrbit.IntegrationTests`.
+    - Tests where you test classes with satisfied dependencies and their integration.
+    - This library is not aware of internal code of `SafeOrbit.IntegrationTests`.
 3. **Performance tests**
-    * These are experimental tests and the results may vary for the computers.
-    * You can measure and test the performance of the classes against a target goal.
-    * The project is **not** aware of internal code of `SafeOrbit`.
+    - These are experimental tests and the results may vary for the computers.
+    - You can measure and test the performance of the classes against a target goal.
+    - The project is **not** aware of internal code of `SafeOrbit`.
 4. **Test apps**
-    * They exist in tests/apps folder and they're stand-alone app's that tests and shows data.
+    - They exist in tests/apps folder and they're stand-alone app's that tests and shows data.
 
 #### Naming
 
@@ -90,9 +90,9 @@ The naming convention for tests are: `UnitOfWork_StateUnderTest_ExpectedBehavior
 
 The AAA (Arrange, Act, Assert) pattern is the preferred way of writing tests.
 
-* _Arrange_ your objects, creating and setting them up as necessary.
-* _Act_ on an object.
-* _Assert_ that something is as expected.
+- _Arrange_ your objects, creating and setting them up as necessary.
+- _Act_ on an object.
+- _Assert_ that something is as expected.
 
 An example is:
 

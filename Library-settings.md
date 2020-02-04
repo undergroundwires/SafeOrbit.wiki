@@ -5,7 +5,7 @@
 - [Library settings](#library-settings)
   - [StartEarlyAsync (recommended)](#startearlyasync-recommended)
   - [Change security settings](#change-security-settings)
-    - [Read more](#read-more)
+    - [See also](#see-also)
 
 ## StartEarlyAsync (recommended)
 
@@ -17,7 +17,7 @@ You can also set a protection mode from the start, see [change security settings
 
 ## Change security settings
 
-**SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](https://github.com/undergroundwires/SafeOrbit/wiki/SafeContainer) that provides injection detection.
+**SafeOrbit** as a class library is secured as default against memory or code injections. The inner classes or **SafeOrbit** are provided by a [SafeContainer](,/SafeContainer) that provides injection detection.
 
 Memory injection is enabled as default. It provides self security on client side applications, but on a protected server disabling the memory injection for more performance is recommended.
 
@@ -37,7 +37,7 @@ You can change change the protection mode any time you'd like:
  SafeOrbitCore.Current.Factory.ProtectionMode = SafeContainerProtectionMode.FullProtection;
 ```
 
-### Read more
+### See also
 
-- [InjectionDetector](./InjectionDetector.md)
-- [SafeContainer](./SafeContainer.md)
+- [InjectionDetector](./InjectionDetector)
+- [SafeContainer](./SafeContainer)

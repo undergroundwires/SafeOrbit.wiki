@@ -43,5 +43,5 @@ You can even change/disable the protection mode dynamically.
 
 ## See also
 
-- [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeObject/SafeObjectTests.cs) (example usages)
-- [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeObject/SafeObjectTests.cs) (expected behavior)
+- [InjectionDetector](./InjectionDetector)
+- [SafeContainer](./SafeContainer)

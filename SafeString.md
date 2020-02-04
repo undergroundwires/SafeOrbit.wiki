@@ -1,6 +1,6 @@
 # SafeString : Protect your strings
 
-`SafeString` represents an encrypted string that's not leaked in the memory. It has more advantages than similar classes because of the security design of the application. It's modifiable and can work with [different encodings](#supported-encodings#).
+`SafeString` represents an encrypted string that's not leaked in the memory. It has more advantages than similar classes because of the security design of the application. It's modifiable and can work with [different encodings](#supported-encodings).
 
 **Example usage:**
 
@@ -12,7 +12,7 @@
  //safeString will hold encrypted "test" text
   ```
 
-`SafeString` uses [`SafeBytes`](#safebytes-protect-every-single-byte) as its internal data storage. That makes `SafeString` safe to both modify and compare with other `string` and `SafeString` instances.
+`SafeString` uses [`SafeBytes`](./SafeBytes) as its internal data storage. That makes `SafeString` safe to both modify and compare with other `string` and `SafeString` instances.
 
 ## SafeString vs [System.Security.SecureString](https://msdn.microsoft.com/en-us/library/system.security.securestring(v=vs.110).aspx)
 
@@ -61,5 +61,5 @@ And do not forget, it might not be a good idea to reveal information in the memo
 
 ## See also
 
-- [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeString/SafeStringTests.cs) (example usages)
-- [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeString/SafeStringTests.cs) (expected behavior)
+- [SafeBytes](./SafeBytes) (example usages)
+

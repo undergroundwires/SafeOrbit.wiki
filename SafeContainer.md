@@ -22,11 +22,11 @@ This class is used widely in `SafeOrbit` for dependency injection pattern, [you 
 
 Each stamp is hashed with salts. Stamps are created depending of the instance life time.
 
-**`SafeContainer`** protects the stamps via [`SafeObject`](./SafeObject.md) instance.
+**`SafeContainer`** protects the stamps via [`SafeObject`](./SafeObject) instance.
 
-It uses [`InjectionProtector`](./InjectionDetector.md) to protect its instances and instance creation logic.
+It uses [`InjectionProtector`](./InjectionDetector) to protect its instances and instance creation logic.
 
 ## See also
 
-- [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/SafeContainer/SafeContainerTests.cs) (example usages)
-- [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/SafeContainer/SafeContainerTests.cs) (expected behavior)
+- [SafeObject](./SafeObject)
+- [InjectionDetector](./InjectionDetector)

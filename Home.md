@@ -8,36 +8,36 @@
 |  Exception serialization |     ✔        |       ✔     |       ✖     |
 |   Non zero bytes randoms |     ✔        |       ✔     |       ✖     |
 
-## [Contribute](./Contribute.md)
+## [Contribute](./Contribute)
 
 - [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
 - [Join the coding process](./Contribute.md#join-the-coding-process)
-  - [Fork it](./Contribute.md#fork-it)
-  - [Coding conventions](./Contribute.md#coding-conventions)
-    - [Constructor injection](./Contribute.md#constructor-injection)
-      - [Suggested pattern](./Contribute.md#suggested-pattern)
-  - [Tests](./Contribute.md#tests)
+  - [Fork it](./Contribute#fork-it)
+  - [Coding conventions](./Contribute#coding-conventions)
+    - [Constructor injection](./Contribute#constructor-injection)
+      - [Suggested pattern](./Contribute#suggested-pattern)
+  - [Tests](./Contribute#tests)
 
 ## Library
 
-- [**Library Settings**](./Library-settings.md)
-  - [StartEarly](./Library-settings.md#startearly-recommended) **(recommended)**
-  - [Change security settings](./Library-settings.md#change-security-settings)
+- [**Library Settings**](./Library-settings)
+  - [StartEarly](./Library-settings#startearly-recommended) **(recommended)**
+  - [Change security settings](./Library-settings#change-security-settings)
 
 ## Memory
 
-- [SafeString](./SafeString.md)
-- [SafeBytes](./SafeBytes.md)
-- [SafeObject](./SafeObject.md)
-- [SafeMemoryStream](./SafeMemoryStream.md)
-- [InjectionDetector](./InjectionDetector.md)
+- [SafeString](./SafeString)
+- [SafeBytes](./SafeBytes)
+- [SafeObject](./SafeObject)
+- [SafeMemoryStream](./SafeMemoryStream)
+- [InjectionDetector](./InjectionDetector)
 
 ## Cryptography
 
-- [Encryption](./Encryption.md)
-  - [AES-256](./Encryption.md#aes-the-isafeencrpytor)
-  - [Blowfish](./Encryption.md#blowfish-the-ifastencryptor)
+- [Encryption](./Encryption)
+  - [AES-256](./Encryption#aes-the-isafeencrpytor)
+  - [Blowfish](./Encryption#blowfish-the-ifastencryptor)
 - [Hashers](./Hashers)
-  - [MurmurHash (Murmur32)](./Hashers.md#murmur32-the-ifasthasher)
-  - [SHA512](./Hashers.md#sha512-the-isafehasher)
-- [Random](./Random.md)
+  - [MurmurHash (Murmur32)](./Hashers#murmur32-the-ifasthasher)
+  - [SHA512](./Hashers#sha512-the-isafehasher)
+- [Random](./Random)
