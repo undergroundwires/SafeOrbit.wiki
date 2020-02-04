@@ -1,11 +1,10 @@
 # Hashing
 
-Supported :
 - [Hashing](#hashing)
-  - [Murmur32](#murmur32)
-  - [SHA512](#sha512)
+  - [Murmur32 the `IFastHasher`](#murmur32-the-ifasthasher)
+  - [SHA512 the `SafeHasher`](#sha512-the-safehasher)
 
-## Murmur32
+## Murmur32 the `IFastHasher`
 
 - **Murmur32** algorithm is implemented as `IFastHasher`.
 - One of the fastest hashing algorithms, if not the fastest.
@@ -14,7 +13,7 @@ Supported :
 - It passes the vector tests and is the true C# implementation.
 - [Read more on Wikipedia](https://en.wikipedia.org/wiki/MurmurHash)
 
-## SHA512
+## SHA512 the `SafeHasher`
 
 - **Sha512Hasher** is the implementation of `ISafeHasher`.
 - One of the strongest hashing algorithms, if not the strongest.

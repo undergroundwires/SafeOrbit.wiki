@@ -35,15 +35,15 @@ Both `SafeRandom` and `FastRandom` implements `ICryptoRandom`. They're simple wr
 
 ## RNG Comparisons
 
-* The OS crypto API is obviously the fastest, and very strong, except perhaps if the OS or hardware manufacturers have backdoor'd it.  So it should always be used, but not exclusively.
-* The bouncy castle `ThreadedSeedGenerator` output is not very random.
-* `SafeOrbit` `ThreadSchedulerRng` seems to produce good entropy, but rather slowly.
-* `SafeOrbit` `ThreadedSeedGeneratorRng` is a wrapper around bouncy castle `ThreadedSeedGenerator`, which collects 8x more data than necessary, and mixes it all together, to create hopefully one good output random stream.
+- The OS crypto API is obviously the fastest, and very strong, except perhaps if the OS or hardware manufacturers have backdoored it.  So it should always be used, but not exclusively.
+- The bouncy castle `ThreadedSeedGenerator` output is not very random.
+- `SafeOrbit` `ThreadSchedulerRng` seems to produce good entropy, but rather slowly.
+- `SafeOrbit` `ThreadedSeedGeneratorRng` is a wrapper around bouncy castle `ThreadedSeedGenerator`, which collects 8x more data than necessary, and mixes it all together, to create hopefully one good output random stream.
 
 **Sample Performance** (Max OSX 10.9.4 Mavericks, Intel Core i5)
 
 |                    AlgorithmName | bits per bit | elapsed sec | effective rate |
-|----------------------------------|--------------|-------------|----------------|
+|----------------------------------|-------------:|------------:|---------------:|
 |              FastRandomGenerator |        0.999 |       0.006 |   1.47 MiB/sec |
 |              SafeRandomGenerator |        1.000 |      36.799 |   222.61 B/sec |
 |   SystemRNGCryptoServiceProvider |        0.999 |       0.002 |   4.89 MiB/sec |
@@ -79,18 +79,20 @@ SafeOrbit can guarantee it will only improve the quality of crypto random.
 
 Let's hypothetically suppose a nefarious government agency (or simple incompetence) has undermined your OS crypto random provider.  To you, the output looks random.  You have been told this output is cryptographically strong random.  But the hypothetical nefarious agency (or just some kid on the internet) has some secret way of guessing the supposedly random values generated on your system.  What you can do to improve your security is to pull supposedly random data from different sources, mix them all together, and as long as *any* of them is effectively random (as a key to OTP), then your output is effectively random (as a OTP ciphertext).
 
-* Let there be an arbitrary number of supposedly crypto random sources, or entropy sources, named `A`, `B`, `C`, ...  Let us distrust their entropic integrity or usefulness as cryptographic entropy sources.
-* Choose a secure crypto hash function, or a suite of hash functions, with output size `m`.
-* When a user requests `n` bytes of random data, repeat this process for every `m` bytes requested:
-  * Read `m` bytes from each of the sources `A`, `B`, `C`, ...
-  * Compare each of them against each other for equality, and eliminate any duplicates.
-  * Generate hashes `A'`, `B'`, `C'`, ...  The hash functions used for each may be different from each other, and/or may be chained or mixed, provided they are all considered unbroken cryptographic hash functions, with the same output size m.
-  * Combine the hashes `A'`, `B'`, `C'`, ... via XOR, and return the result to the user, up to the number of bytes requested.
+- Let there be an arbitrary number of supposedly crypto random sources, or entropy sources, named `A`, `B`, `C`, ...  Let us distrust their entropic integrity or usefulness as cryptographic entropy sources.
+- Choose a secure crypto hash function, or a suite of hash functions, with output size `m`.
+- When a user requests `n` bytes of random data, repeat this process for every `m` bytes requested:
+  - Read `m` bytes from each of the sources `A`, `B`, `C`, ...
+  - Compare each of them against each other for equality, and eliminate any duplicates.
+  - Generate hashes `A'`, `B'`, `C'`, ...  The hash functions used for each may be different from each other, and/or may be chained or mixed, provided they are all considered unbroken cryptographic hash functions, with the same output size m.
+  - Combine the hashes `A'`, `B'`, `C'`, ... via XOR, and return the result to the user, up to the number of bytes requested.
 
 By comparison, `FastRandom` is a simple wrapper around a PRNG, which uses `SafeRandom` for seed material.
 
 ### See Also
+
 Bouncy Castle C# API
-* [Homepage](http://www.bouncycastle.org/csharp/)
-* [Git](https://github.com/bcgit/bc-csharp)
+
+- [Homepage](http://www.bouncycastle.org/csharp/)
+- [Git](https://github.com/bcgit/bc-csharp)
   

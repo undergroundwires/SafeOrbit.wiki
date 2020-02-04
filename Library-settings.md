@@ -3,11 +3,11 @@
 **`SafeOrbitCore`** is a singleton class where you can [change the security levels](#change-security-settings) and [start the library early](#startearly).
 
 - [Library settings](#library-settings)
-  - [StartEarly (recommended)](#startearly-recommended)
+  - [StartEarlyAsync (recommended)](#startearlyasync-recommended)
   - [Change security settings](#change-security-settings)
     - [Read more](#read-more)
 
-## StartEarly (recommended)
+## StartEarlyAsync (recommended)
 
 **For better performance**, it's **highly recommended** to start the application early in your application start with `SafeOrbitCore.Current.StartEarly();`.
 

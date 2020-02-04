@@ -8,17 +8,17 @@ SafeBytes encryption has different levels. The first level is to have cryptologi
 
 ```C#
  var safeBytes = new SafeBytes();
- safeBytes.Append(0);
- safeBytes.Append(5);
- safeBytes.Append(10);
- //safeBytes will hold encrypted 0,5,10 as inner binary
-  ```
+ await safeBytes.AppendAsync(0);
+ await safeBytes.AppendAsync(5);
+ await safeBytes.AppendAsync(10);
+ // safeBytes will hold encrypted 0,5,10 as inner binary
+```
 
 ## SafeByte
 
 `SafeByte` represents a single byte protected in the memory. They're hashed with a key that's different for each application start. The result of hash with a session key that's created by `SafeRandom`.
 
-`SafeByte` is the first security layer of both `SafeString` and `SafeBytes`. 
+`SafeByte` is the first security layer of both `SafeString` and `SafeBytes`.
 
 `SafeByte` holds instructions to decrypt the encryption of a single `byte`. The encrypted data (representing a single byte) is not visible in the memory.
 

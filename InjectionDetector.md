@@ -16,33 +16,32 @@ You can scan and alert the injections using [`InjectionDetector`](#injection-det
     protector.AlertUnnotifiedChanges(obj); //throws as the change is not notified.
 ```
 
-
 **Example:**
 
-Let's say that we have `UserCreditials` that holds sensitive data, and we want to secure this class in the memory.
+Let's say that we have `UserCredentials` that holds sensitive data, and we want to secure this class in the memory.
 
 ```C#
-    var safeUserCreditials = new SafeObject<UserCreditials>(); //Creates a new instance of UserCreditials
-    safeUserCreditials.Object.Username = "newUserName"; // modify the inner object
-    safeUserCreditials.Object.Password = "safePassword";
-    safeUserCreditials.VerifyChanges(); //verifies that the changes are made by the application
-    safeUserCreditials.CloseToAllChanges(); //closes the object to further modifications (note that VerifyChanges cannot be used after this method is called)
+    var credentials = new SafeObject<UserCredentials>(); // Creates a new instance of UserCredentials
+    credentials.Object.Username = "newUserName"; // Modify the inner object
+    credentials.Object.Password = "safePassword";
+    credentials.VerifyChanges(); // Stamps changes
+    credentials.CloseToAllChanges(); // Closes the object to further modifications (note that VerifyChanges cannot be used after this method is called)
 ```
 
-You can use the `InitialSafeObjectSettings` class to set an existing instance of `UserCreditials` or more:
+You can use the `InitialSafeObjectSettings` class to set an existing instance of `UserCredentials` or more:
 
 ```C#
-    var safeUserCreditials = new SafeObject<UserCreditials>(new InitialSafeObjectSettings
+    var safeUserCredentials = new SafeObject<UserCredentials>(new InitialSafeObjectSettings
     {
-        InitialValue = existingUserCreditials,
+        InitialValue = existingUserCredentials,
         IsModifiable = true,
         ProtectionMode = SafeObjectProtectionMode.StateAndCode
-    }); //secures the "existingUserCreditials"
+    }); //secures the "existingUserCredentials"
 ```
 
 You can change the protection level depending on an object. For example if your object is stateless, there is no reason to protect the state and you can set the protection mode initially to `SafeObjectProtectionMode.JustCode` or use `safeObject.SetProtectionMode(SafeObjectProtectionMode.JustCode)` dynamically.
 
 ## Closer look
 
-* [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/InjectionDetector/InjectionDetectorTests.cs) (example usages)
-* [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/InjectionDetector/InjectionDetectorTests.cs) (expected behavior)
+- [Integration tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/IntegrationTests/Memory/InjectionDetector/InjectionDetectorTests.cs) (example usages)
+- [Unit tests](https://github.com/undergroundwires/SafeOrbit/blob/master/src/tests/UnitTests/Memory/InjectionDetector/InjectionDetectorTests.cs) (expected behavior)

@@ -35,16 +35,16 @@
 2. You inject the dependencies from constructors **for the production mode**. It allows the library user to use the simple constructors and makes the library take advantage of ``SafeContainer`` protection:
 
    ```C#
-   public class Class
+   public class SafeOrbitClass
    {
       // For internal testing
       private readonly IInjectedService _injectedService; // Consume this
-      internal Class(IInjectedService injectedService)
+      internal SafeOrbitClass(IInjectedService injectedService)
       {
          _injectedService = injectedService;
       }
       // For production mode
-      public class { } : this(LibraryManagement.Factory.Get<IInjectedService>());
+      public SafeOrbitClass { } : this(LibraryManagement.Factory.Get<IInjectedService>());
    }
    ```
 
@@ -82,6 +82,36 @@ It's much appreciated that you test your code. There are three kind of tests for
 4. **Test apps**
     * They exist in tests/apps folder and they're stand-alone app's that tests and shows data.
 
+#### Naming
+
+The naming convention for tests are: `UnitOfWork_StateUnderTest_ExpectedBehavior` that's suggested by [Roy Oshrove](http://osherove.com/blog/2005/4/3/naming-standards-for-unit-tests.html). It produces names like `Remove_IndexParameterHigherThanLength_ThrowsArgumentOutOfRangeException`.
+
+#### Arranging
+
+The AAA (Arrange, Act, Assert) pattern is the preferred way of writing tests.
+
+* _Arrange_ your objects, creating and setting them up as necessary.
+* _Act_ on an object.
+* _Assert_ that something is as expected.
+
+An example is:
+
+```C#
+    [Test]
+    public void Clear_OnDisposedObject_ThrowsObjectDisposedException()
+    {
+        // Arrange
+        var sut = GetSut();
+        sut.Dispose();
+
+        // Act
+        void CallOnDisposedObject() => sut.Clear();
+
+        // Assert
+        Assert.That(CallOnDisposedObject, Throws.TypeOf<ObjectDisposedException>());
+    }
+```
+
 ### Strong name signing
 
 All SafeOrbit assemblies are [strong-named](http://msdn.microsoft.com/en-us/library/wd40t7ad.aspx).
@@ -96,14 +126,8 @@ The reasoning is that:
 
 The private key is checked in the repository. It's a common misconception to take signing assemblies as a security practices but they are used for identity rather than security. A strong name helps to provide a unique identity for an assembly. The purpose of strong named assemblies is to be able to differentiate among versions of the same assembly, not to determine the creator of it.  
 
-### Contact me
-
-Contact me at `undergroundwires@safeorb.it` for further questions.
-
-Enjoy coding!
-
 ## Donate
 
-You can also support the project by buying me a coffee
+Buy me a coffee
 
 [![Donate](https://raw.githubusercontent.com/undergroundwires/SafeOrbit/master/docs/img/paypal_donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CXXENGW8QMABC)

@@ -3,8 +3,8 @@
 There are **AES** and **Blowfish** implementations to provide stronger and faster security. They are  are pretty easy-to use and are implemented in a secure way. They can be used synchronously and asynchronously.
 
 - [Encryption](#encryption)
-  - [AES the ISafeEncryptor](#aes-the-isafeencryptor)
-  - [Blowfish the IFastEncryptor](#blowfish-the-ifastencryptor)
+  - [AES the `ISafeEncryptor`](#aes-the-isafeencryptor)
+  - [Blowfish the `IFastEncryptor`](#blowfish-the-ifastencryptor)
   - [Asynchronous encryption](#asynchronous-encryption)
 
 ## AES the `ISafeEncryptor`

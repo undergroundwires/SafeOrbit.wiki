@@ -1,6 +1,7 @@
 # SafeContainer
 
 **`SafeContainer`** is a dependency container that detects injections to its instances.
+
 - [SafeContainer](#safecontainer)
   - [How to use](#how-to-use)
     - [Change security settings](#change-security-settings)
@@ -17,13 +18,13 @@ This class is used widely in `SafeOrbit` for dependency injection pattern, [you 
 
 ## How it works internally
 
-**`SafeContainer`** saves the information (code, state) of the object. This operation is called **stamping** (`IStamp`) and handled by `IStamper`. 
+**`SafeContainer`** saves the information (code, state) of the object. This operation is called **stamping** (`IStamp`) and handled by `IStamper`.
 
 Each stamp is hashed with salts. Stamps are created depending of the instance life time.
 
-**`SafeContainer`** protects the stamps via (`SafeObject`)[https://github.com/undergroundwires/SafeOrbit/wiki/SafeObject] instance.
+**`SafeContainer`** protects the stamps via [`SafeObject`](./SafeObject.md) instance.
 
-It uses (`InjectionProtector`)[https://github.com/undergroundwires/SafeOrbit/wiki/InjectionDetector] to protect its instances and instance creation logic. 
+It uses [`InjectionProtector`](./InjectionDetector.md) to protect its instances and instance creation logic.
 
 ## See also
 
