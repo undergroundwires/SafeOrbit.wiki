@@ -39,7 +39,7 @@
 
 - Reveal char by char using `RevealDecryptedCharAsync` without any performance trade-off.
 - Reveal the string as bytes using `RevealDecryptedBytesAsync`.
-- Get the inner encrypted ISafeBytes instance per character using `GetAsSafeBytes`.
+- Get the inner encrypted `ISafeBytes` instance per character using `GetAsSafeBytes`.
 - Or you can get the whole string as disposable string in memory using `RevealDecryptedStringAsync`. Example:
 
   ```C#
@@ -62,4 +62,3 @@ And do not forget, it might not be a good idea to reveal information in the memo
 ## See also
 
 - [SafeBytes](./SafeBytes) (example usages)
-
