@@ -11,7 +11,7 @@
 ## [Contribute](./Contribute)
 
 - [Open issues](https://github.com/undergroundwires/SafeOrbit/issues)
-- [Join the coding process](./Contribute.md#join-the-coding-process)
+- [Join the coding process](./Contribute#join-the-coding-process)
   - [Fork it](./Contribute#fork-it)
   - [Coding conventions](./Contribute#coding-conventions)
     - [Constructor injection](./Contribute#constructor-injection)

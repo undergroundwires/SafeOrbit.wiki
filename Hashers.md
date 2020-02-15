@@ -9,7 +9,7 @@
 - **Murmur32** algorithm is implemented as `IFastHasher`.
 - One of the fastest hashing algorithms, if not the fastest.
 - Vulnerable to collisions.
-- Should be seeded with [a strong random buffer](./Random.md)
+- Should be seeded with [a strong random buffer](./Random)
 - It passes the vector tests and is the true C# implementation.
 - [Read more on Wikipedia](https://en.wikipedia.org/wiki/MurmurHash)
 
